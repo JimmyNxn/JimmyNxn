@@ -1,0 +1,7 @@
+.git
+.venv
+venv
+.env
+.garminconnect
+tests
+**/__pycache__
